@@ -1,6 +1,6 @@
-Name- Suyash .P. Desai
-Roll no. – F-29
-Group No- F-06
+Name- Suyash .P. Desai <br>
+Roll no. – F-29 <br>
+Group No- F-06 <br>
 We can reduce individual carbon footprint by various ways. Some of them are –
 1. Driving less- We should only drive vehicles when really necessary and using public transport can drastically reduce carbon emissions as instead of 50 people traveling in 50 cars, 50 people can travel in a single bus, thus reducing the emissions drastically.
 2. Checkups of personal travel vehicle- Regular servicing of our car reduces the emission levels, checking the air pressure in tires and not using Air conditioner can also contribute to reducing emission levels.
